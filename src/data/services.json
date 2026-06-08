@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Hair Styling",
+    "duration": "45 min",
+    "price": 35
+  },
+  {
+    "id": 2,
+    "name": "Doctor Consultation",
+    "duration": "30 min",
+    "price": 50
+  },
+  {
+    "id": 3,
+    "name": "Car Service",
+    "duration": "60 min",
+    "price": 80
+  }
+]
